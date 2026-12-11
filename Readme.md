@@ -77,4 +77,26 @@ python main.py --task discover --domain Weather --level 3 --use_extracted <extra
 python main.py --task integrate --domain Weather --level 3 
 python main.py --task rank --domain Weather --level 3 
 ```
+## Cite 
 
+Please cite our paper if you find anything helpful! 🙂
+
+```
+@article{li2026tear,
+author = {Li, Tong and Ding, Shuye and Wang, Jiachuan and Zhang, Yongqi and Li, Shuangyin and Chen, Lei and Li, Bo},
+title = {TEAR: Table Extraction with Attribute Recommendation from Texts via Large Language Models},
+year = {2026},
+issue_date = {Month Year},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {4},
+number = {6},
+url = {https://doi.org/10.1145/3856374},
+doi = {10.1145/3856374},
+journal = {Proc. ACM Manag. Data},
+month = dec,
+articleno = {379},
+numpages = {28},
+keywords = {table extraction, attribute recommendation, text-to-table, large language models}
+}
+```
